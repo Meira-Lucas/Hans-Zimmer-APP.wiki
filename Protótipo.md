@@ -1,6 +1,6 @@
 - Finalidade do app
-- biografia
-- empresas onde trabalhou
-- trabalhos/ obras
+- Biografia
+- Empresas onde trabalhou
+- Trabalhos/ obras
    
 
