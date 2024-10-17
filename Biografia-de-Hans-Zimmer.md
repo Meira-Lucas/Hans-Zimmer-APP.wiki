@@ -155,6 +155,16 @@
 
 [Ouvir a Música](https://www.youtube.com/watch?v=igtwOdqboT0&ab_channel=WaterTowerMusic)
 
+### 2024 - Top Gun: Maverick
 
+![images](https://github.com/user-attachments/assets/518bb879-034d-4cc8-a79d-505b656a437e)
 
+[Ouvir a Música](https://www.youtube.com/watch?v=5zq7ujKwuRY&ab_channel=InterscopeRecords)
+
+2021 – [Dune](https://pt.wikipedia.org/wiki/Duna_(2021))
+2021 – [The Boss Baby: Family Business](https://pt.wikipedia.org/wiki/The_Boss_Baby:_Family_Business)
+2021 – [No Time To Die](https://pt.wikipedia.org/wiki/007_-_Sem_Tempo_para_Morrer)
+2021 – [Space Jam: A New Legacy](https://pt.wikipedia.org/wiki/Space_Jam:_A_New_Legacy)
+2020 – [Wonder Woman 1984](https://pt.wikipedia.org/wiki/Wonder_Woman_1984)
+2020 – [The SpongeBob Movie: Sponge on the Run](https://pt.wikipedia.org/wiki/The_SpongeBob_Movie:_Sponge_on_the_Run)
 
