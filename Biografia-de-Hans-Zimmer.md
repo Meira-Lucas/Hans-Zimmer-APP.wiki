@@ -138,3 +138,10 @@
 **Descrição:** Uma das maiores desenvolvedoras de jogos do mundo, famosa por franquias como "Assassin’s Creed", "Far Cry" e "Just Dance".
 
 **Projetos com Zimmer:** Participação na trilha sonora do filme "Assassin’s Creed", que é baseado na popular série de jogos.
+
+# Trabalhos 
+
+Filmografia
+2024 – Kung Fu Panda 4 
+[Ouvir a Música](https://www.youtube.com/watch?v=ecft7LcGW1w&ab_channel=HansZimmer-Topic)
+2024 – [Dune: Part Two](https://pt.wikipedia.org/wiki/Dune:_Part_Two)
