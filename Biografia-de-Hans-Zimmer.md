@@ -133,7 +133,7 @@
 
 ![download](https://github.com/user-attachments/assets/68d9b3fd-c8c0-479e-9187-dc377c0ae085)
 
-- [Ubisoft](https://www.ubisoft.com/pt-br/)
+### [Ubisoft](https://www.ubisoft.com/pt-br/)
 
 **Descrição:** Uma das maiores desenvolvedoras de jogos do mundo, famosa por franquias como "Assassin’s Creed", "Far Cry" e "Just Dance".
 
