@@ -366,72 +366,84 @@
 
 ### 2013 – O Cavaleiro Solitário
 
+![download](https://github.com/user-attachments/assets/8d67dfaf-f265-4776-aff0-6b1847b60901)
 
-[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+[Ouvir a Música](https://www.youtube.com/watch?v=RZIVphczMbY&ab_channel=NuSHOCKWAVEmedia)
 
 
 ### 2013 – Man of Steel
 
+![download](https://github.com/user-attachments/assets/06975965-9799-4d4c-8d8f-99c3a98150aa)
 
-[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+[Ouvir a Música](https://www.youtube.com/watch?v=w4OdIOGBW2Q&ab_channel=JexMavik)
 
 
 ### 2012 – The Dark Knight Rises
 
+![download](https://github.com/user-attachments/assets/e8f8e1f6-ffca-42b7-a9ed-36a484ba0c30)
 
-[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+[Ouvir a Música](https://www.youtube.com/watch?v=XdqLSAfJuLM&list=PL42FBC328A8F8F7F8&ab_channel=MovieMusic)
 
 
 ### 2012 – Madagascar 3: Os Procurados
 
+![download](https://github.com/user-attachments/assets/a271217f-5ada-4083-8bae-687c99c5fd12)
 
-[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+[Ouvir a Música](https://www.youtube.com/watch?v=-rEHOrvBgT4&list=PL646103C1109B0449&ab_channel=ArcticFresh3000)
 
 
 ### 2011 – Sherlock Holmes: O Jogo de Sombras
 
+![download](https://github.com/user-attachments/assets/d9f17831-b3ea-4047-a528-447813e02c2a)
 
-[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+[Ouvir a Música](https://www.youtube.com/watch?v=oN4N1ZHo8Ks&list=PL6FF22C47A184519A&ab_channel=TheSoundAki)
 
 
 ### 2011 – Kung Fu Panda 2
 
+![download](https://github.com/user-attachments/assets/13aeb0d3-406e-4cd9-9ad1-2f743be2cc4a)
 
-[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+[Ouvir a Música](https://www.youtube.com/watch?v=T8r4IiVvuBM&list=PLGqnMd3Mi08r942PJ1R5dkOvB9pV99YfP&ab_channel=JohnPowell-Topic)
 
 
 ### 2011 – Pirates of the Caribbean: On Stranger Tides
 
+![download](https://github.com/user-attachments/assets/65a61168-8d91-4fb5-bb86-d7125d432ec3)
 
-[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+[Ouvir a Música](https://www.youtube.com/watch?v=PPs416S7OFU&list=PLqJZLbXWH6GXzIWe_rCfaPLDc9eHnlUN5&ab_channel=HansZimmer-Topic)
 
 
 ### 2011 – Rango
 
+![download](https://github.com/user-attachments/assets/0d5da913-9a00-4e4e-89ab-540b49efb6a7)
 
-[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+[Ouvir a Música](https://www.youtube.com/watch?v=Dru5GArIHYs&list=PLEhFfahfkybRcuoGx0KUm3C_rymNG4pQ7&ab_channel=HansZimmer-Topic)
 
 
 ### 2011 – O Dilema
 
+![download](https://github.com/user-attachments/assets/21f56a54-e6c7-48d0-8239-e44e952919e5)
 
-[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+[Ouvir a Música](https://www.youtube.com/watch?v=0rtTAw5aee4&ab_channel=UniversalPicturesPortugal)
 
 
 ### 2010 – Como Você Sabe
 
+![download](https://github.com/user-attachments/assets/1a545982-75d9-4800-9a97-274be82b4f17)
 
-[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+[Ouvir a Música](https://www.youtube.com/watch?v=q4gm5Irl0e8&ab_channel=SonyPicturesBrasil)
 
 
 ### 2010 – Megamente
 
+![download](https://github.com/user-attachments/assets/885ba9ea-a08d-41ad-afe0-23dba58a21b4)
 
-[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+[Ouvir a Música](https://www.youtube.com/watch?v=PrMmO2j9Yw8&list=PLu9dGdCOBg4T-YeR6Vf4lMiYmWFdYQcQQ&ab_channel=27Canislupus)
 
 
 ### 2010 – A Origem
 
+![download](https://github.com/user-attachments/assets/e8c7c943-4b4a-4882-9a87-0e70637bfe3b)
 
-[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+[Ouvir a Música](https://www.youtube.com/watch?v=MPKmCWjN4kc&ab_channel=diegosauron)
 
