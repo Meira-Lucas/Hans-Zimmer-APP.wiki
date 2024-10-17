@@ -123,7 +123,7 @@
 
 ![download](https://github.com/user-attachments/assets/53b750a5-f262-4523-bf58-ac63fea23a5e)
 
-### [activision](https://www.activision.com/)
+### [Activision](https://www.activision.com/)
 
 **Descrição:** Uma das maiores empresas de jogos do mundo, conhecida por suas franquias de sucesso, como "Call of Duty" e "Tony Hawk's Pro Skater".
 
@@ -161,10 +161,156 @@
 
 [Ouvir a Música](https://www.youtube.com/watch?v=5zq7ujKwuRY&ab_channel=InterscopeRecords)
 
-2021 – [Dune](https://pt.wikipedia.org/wiki/Duna_(2021))
-2021 – [The Boss Baby: Family Business](https://pt.wikipedia.org/wiki/The_Boss_Baby:_Family_Business)
-2021 – [No Time To Die](https://pt.wikipedia.org/wiki/007_-_Sem_Tempo_para_Morrer)
-2021 – [Space Jam: A New Legacy](https://pt.wikipedia.org/wiki/Space_Jam:_A_New_Legacy)
-2020 – [Wonder Woman 1984](https://pt.wikipedia.org/wiki/Wonder_Woman_1984)
-2020 – [The SpongeBob Movie: Sponge on the Run](https://pt.wikipedia.org/wiki/The_SpongeBob_Movie:_Sponge_on_the_Run)
+### 2021 - Dune
+
+![download](https://github.com/user-attachments/assets/ed8830b8-3b22-4071-ba60-45c74af97d53)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=BdtiYwSP9ko&ab_channel=WaterTowerMusic)
+
+### 2021 - The Boss Baby: Family Business
+
+![download](https://github.com/user-attachments/assets/5d612f1f-3976-4020-b646-f818d640b633)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=iAp_7q8J-mQ&ab_channel=HansZimmer-Topic)
+
+### 2021 - No Time To Die
+
+![download](https://github.com/user-attachments/assets/5ecbe02c-8931-4585-b44d-bd3426c26db8)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=iAp_7q8J-mQ&ab_channel=HansZimmer-Topic)
+
+### 2021 Space Jam: A New Legacy
+
+![download](https://github.com/user-attachments/assets/173ce9a8-d611-46ec-814a-4c9419a6e857)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=Je6--G6lo04&ab_channel=Jynxanois)
+
+### 2020 - Wonder Woman 1984
+
+![download](https://github.com/user-attachments/assets/6625d3e9-1b8d-4ba3-b7a4-ebef55b26ffa)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=BlhLQzV1uPg&ab_channel=WaterTowerMusic)
+
+### 2020 – The SpongeBob Movie: Sponge on the Run
+
+![download](https://github.com/user-attachments/assets/7e15be79-49c4-42a4-86ca-062311f3b2f9)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=H4cCxqNcqb8&list=PLzAL2ZlsHIO148rQPVQGW_6SScyokKouo&ab_channel=HansZimmer%26SteveMazarro-Topic)
+
+### 2019 – Sete Mundos, Um Planeta
+
+![download](https://github.com/user-attachments/assets/8c73eeed-1138-448e-b30b-6f7b6c7dec83)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=LfNEFYtyVpQ&ab_channel=SubersiveIndie)
+
+### 2019 – X-Men: Fênix Negra
+
+![download](https://github.com/user-attachments/assets/6a9c9462-a52e-4acf-8442-ff0984b17cb7)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=R10cdFxz1ao&ab_channel=GillesNuytens)
+
+
+### 2019 – O Rei Leão
+
+![download](https://github.com/user-attachments/assets/30cde9e9-8ec4-4d99-89b7-0415dfab9433)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=UDjc3R_Dfjc&ab_channel=DisneyMusicBRVEVO)
+
+
+### 2018 – Widows
+
+![download](https://github.com/user-attachments/assets/4a0fe5b3-0223-409f-9265-4ec0f229fe0e)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=1K6mTUmqV98&ab_channel=HansZimmerVEVO)
+
+
+### 2017 – The Boss Baby
+
+![download](https://github.com/user-attachments/assets/89eca422-21a1-4d9f-8249-f4d7353bf8cc)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=iAp_7q8J-mQ&list=RDiAp_7q8J-mQ&start_radio=1&ab_channel=HansZimmer-Topic)
+
+
+### 2017 – Planeta Azul II
+
+![download](https://github.com/user-attachments/assets/126cac32-38b8-4155-a696-a0c1d58b44b5)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=1ktP8ZmiG5U&list=PL7HPZBSVckcCKbl2Z-7QhmgOK4P6mAM-Z&ab_channel=JacobShea-Topic)
+
+
+### 2017 – Blade Runner 2049
+
+![download](https://github.com/user-attachments/assets/44f85909-b27a-4d36-b5fa-2e852c2cecc9)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=d3clrkLNTSA&ab_channel=HansZimmer-Topic)
+
+
+### 2017 – Dunkirk
+
+![download](https://github.com/user-attachments/assets/86d6b747-3fa2-41bc-a790-5aa0544fde22)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=wlXjP59jZCM&list=PLBKadB95sF47WKNRw29jbXQzsjJolN5Gx&ab_channel=WaterTowerMusic)
+
+
+### 2017 – Genius
+
+![download](https://github.com/user-attachments/assets/fb5d228e-e96a-4445-8a03-feccf75f7970)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=0EQl45egGis&ab_channel=MilanRecordsUSA)
+
+
+### 2016 – Hidden Figures
+
+![download](https://github.com/user-attachments/assets/183b2b78-e48d-4fb8-a131-a2959b3afc61)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=t5-LbqdIDLY&list=PLARZIYxvF3eod8XEgvv8IcPrzjoEG9UOB&ab_channel=HansZimmer-Topic)
+
+
+### 2016 – Planeta Terra II
+
+![download](https://github.com/user-attachments/assets/e7530e26-eeda-41f9-80c7-a5bedb3513f2)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=Qh_runxXook&ab_channel=TrailerMusic)
+
+
+### 2016 – Inferno
+
+![download](https://github.com/user-attachments/assets/02e0a78e-86cd-459b-837f-fbf5c20301c4)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=BY8B92iuf4M&ab_channel=HansZimmer-Topic)
+
+
+### 2016 – Batman v Superman: Dawn of Justice
+
+![download](https://github.com/user-attachments/assets/90eb9556-f1d1-4fda-837b-5c1a670ae2ff)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=z9BL59uiAz8&list=PLBKadB95sF44vjNzNABcYoF_7ae6lAgJM&ab_channel=WaterTowerMusic)
+
+
+### 2016 – Kung Fu Panda 3
+
+![download](https://github.com/user-attachments/assets/40999a3d-84e6-4f48-8895-f76f4d156639)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=10601n0Y84w&list=PLeNErtgP0mU8IBTKkb1uMThNMFKnYPKQ8&ab_channel=SoundtrackStudioA)
+
+
+### 2015 – Freeheld
+
+![download](https://github.com/user-attachments/assets/2942852e-1055-4072-ad00-23370b3d516f)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=vLRJXH6UQ_Q&list=PLHa0iScbWC1wzlNHLSLMw7EdrtfVlyZI_&ab_channel=HansZimmer-Topic)
+
+
+### 2015 – O Pequeno Príncipe
+
+![download](https://github.com/user-attachments/assets/261ee530-9f62-4d9a-830d-1a8ddd778475)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=qzoZLXtxffo&list=PLczFyaI8DEzhFp6S5mLYPc6dpQg8Z_UUT&ab_channel=BecauseMusic)
+
+
+### 2015 – Terminator: Genisys
+
+![download](https://github.com/user-attachments/assets/79ddab1b-7e9e-41c0-b5db-700a2ae6c2fa)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
 
