@@ -92,7 +92,7 @@
 
 ![download](https://github.com/user-attachments/assets/099ec290-0934-4d65-bdd2-58e2bd89f6c0)
 
-- [Sony Pictures Entertainment](https://pt.wikipedia.org/wiki/Sony_Pictures_Entertainment).
+- [Sony Pictures Entertainment](https://www.sonypictures.com/).
 
 **Fundação e História:** Sony Pictures Entertainment, uma subsidiária da Sony Corporation, foi originalmente fundada como Columbia Pictures em 1920. Em 1989, a Sony adquiriu a Columbia Pictures, e desde então, a empresa expandiu-se significativamente, incorporando outros estúdios e propriedades.
 
