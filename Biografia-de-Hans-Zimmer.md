@@ -22,7 +22,7 @@
 
 ![download](https://github.com/user-attachments/assets/da6a9342-ffde-404d-a798-3beb10778fb3)
 
-- [The Walt Disney Company](https://www.disney.com.br/) / [Disney](https://www.disney.com.br/)
+### [The Walt Disney Company](https://www.disney.com.br/) / [Disney](https://www.disney.com.br/)
 
 **Fundação e História:** A The Walt Disney Company foi fundada em 16 de outubro de 1923 por Walt Disney e seu irmão Roy O. Disney. Originalmente, a empresa começou como um pequeno estúdio de animação, mas rapidamente cresceu para se tornar uma das maiores e mais influentes corporações de entretenimento do mundo.
 
@@ -32,7 +32,7 @@
 
 ![download](https://github.com/user-attachments/assets/34eaa7b7-de47-436d-b438-6f9a19186481)
 
-- [DreamWorks Animation](https://www.dreamworks.com/)
+### [DreamWorks Animation](https://www.dreamworks.com/)
 
 **Fundação e História:** A DreamWorks Pictures foi fundada em 22 de outubro de 1994 por Steven Spielberg, Jeffrey Katzenberg e David Geffen. O estúdio surgiu com a ideia de criar uma nova abordagem para a produção de filmes, combinando criatividade e inovação.
 
@@ -42,7 +42,7 @@
 
 ![download](https://github.com/user-attachments/assets/09970339-f1ba-4574-a22c-7a31943cbbf2)
 
-- [20th Century Fox](https://www.20thcenturystudios.com/)
+### [20th Century Fox](https://www.20thcenturystudios.com/)
 
 **Fundação e História:** 20th Century Fox foi fundada em 1935 a partir da fusão da Twentieth Century Pictures e da Fox Film Corporation. O estúdio rapidamente se tornou um dos principais estúdios de Hollywood, conhecido por sua produção de filmes de alta qualidade e inovações na indústria cinematográfica.
 
@@ -52,7 +52,7 @@
 
 ![download](https://github.com/user-attachments/assets/f18b215a-41b1-4fed-a737-a64a0ced8f0a)
 
-- [Universal Pictures](https://www.universalpictures.com/)
+### [Universal Pictures](https://www.universalpictures.com/)
 
 **Fundação e História:** Universal Pictures foi fundada em 30 de abril de 1912 por Carl Laemmle, tornando-se um dos estúdios de cinema mais antigos e influentes de Hollywood. Desde seu início, a Universal se destacou por produzir filmes que misturam drama, comédia e horror.
 
@@ -62,7 +62,7 @@
 
 ![download](https://github.com/user-attachments/assets/787ffa55-f8d5-4155-87f1-27449c474403)
 
-- [Columbia Pictures](https://www.sonypictures.com/)
+### [Columbia Pictures](https://www.sonypictures.com/)
 
 **Fundação e História:** Columbia Pictures foi fundada em 19 de janeiro de 1920 por Harry Cohn, Jack Cohn e Joe Brandt. Inicialmente, a empresa começou como um pequeno estúdio de produção, mas rapidamente se estabeleceu como um dos principais estúdios de cinema de Hollywood.
 
@@ -72,7 +72,7 @@
 
 ![download](https://github.com/user-attachments/assets/7e236349-c27b-477f-8852-6066d66665df)
 
-- [Paramount Pictures](https://www.paramountpictures.com/)
+### [Paramount Pictures](https://www.paramountpictures.com/)
 
 **Fundação e História:** Paramount Pictures foi fundada em 8 de maio de 1912 por Adolph Zukor, um dos pioneiros da indústria cinematográfica. O estúdio é conhecido por ser um dos mais antigos e influentes de Hollywood, desempenhando um papel significativo no desenvolvimento do cinema.
 
@@ -82,7 +82,7 @@
 
 ![download](https://github.com/user-attachments/assets/fe21b5f0-638f-4390-b257-07faf499fd42)
 
-- [New Line Cinema](https://www.warnerbros.com/company/divisions/motion-pictures)
+### [New Line Cinema](https://www.warnerbros.com/company/divisions/motion-pictures)
 
 **Fundação e História:** New Line Cinema foi fundada em 1967 por Robert Shaye como uma distribuidora de filmes independentes. O estúdio ganhou notoriedade por sua abordagem inovadora e ousada, se destacando em um cenário dominado por grandes estúdios.
 
@@ -92,7 +92,7 @@
 
 ![download](https://github.com/user-attachments/assets/099ec290-0934-4d65-bdd2-58e2bd89f6c0)
 
-- [Sony Pictures Entertainment](https://www.sonypictures.com/)
+### [Sony Pictures Entertainment](https://www.sonypictures.com/)
 
 **Fundação e História:** Sony Pictures Entertainment, uma subsidiária da Sony Corporation, foi originalmente fundada como Columbia Pictures em 1920. Em 1989, a Sony adquiriu a Columbia Pictures, e desde então, a empresa expandiu-se significativamente, incorporando outros estúdios e propriedades.
 
@@ -102,7 +102,7 @@
 
 ![download](https://github.com/user-attachments/assets/cf865750-49c2-40be-91cd-dbd8f53088e4)
 
-- [Remote Control Productions](https://rcp.family/)
+### [Remote Control Productions](https://rcp.family/)
 
 **Descrição:** O estúdio fundado por Hans Zimmer, que se tornou um importante centro de composição para trilhas sonoras. A empresa abriga vários compositores e músicos que colaboram em projetos de filmes e jogos.
 
@@ -113,7 +113,7 @@
 
 ![download](https://github.com/user-attachments/assets/10f4312e-56b9-4a39-ba8b-21d5aeeb52cc)
 
-- [Interscope Records](https://interscope.com/?srsltid=AfmBOoqIdEWB_5OjzueeS9fC7XqtIsiz58mn_ruLwssC60k4cvwt02F7)
+### [Interscope Records](https://interscope.com/?srsltid=AfmBOoqIdEWB_5OjzueeS9fC7XqtIsiz58mn_ruLwssC60k4cvwt02F7)
 
 **Descrição:** Um selo musical que faz parte do Universal Music Group, conhecido por sua diversidade e por lançar artistas de renome em vários gêneros.
 
@@ -123,7 +123,7 @@
 
 ![download](https://github.com/user-attachments/assets/53b750a5-f262-4523-bf58-ac63fea23a5e)
 
-- [activision](https://www.activision.com/)
+### [activision](https://www.activision.com/)
 
 **Descrição:** Uma das maiores empresas de jogos do mundo, conhecida por suas franquias de sucesso, como "Call of Duty" e "Tony Hawk's Pro Skater".
 
