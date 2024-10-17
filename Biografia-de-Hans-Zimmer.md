@@ -314,3 +314,124 @@
 
 [Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
 
+
+### 2015 – Chappie
+
+![download](https://github.com/user-attachments/assets/563dbb18-fb18-4880-9278-3e3e7a9013ce)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=hbm46kwi3EM&ab_channel=HansZimmer-Topic)
+
+
+### 2014 – Interstellar
+
+![download](https://github.com/user-attachments/assets/658f57b4-5fcc-487a-a983-84ddf0b88a2d)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=UDVtMYqUAyw&ab_channel=Cin%C3%A9mavore)
+
+
+### 2014 – The Amazing Spider-Man 2: Rise of Electro
+
+![download](https://github.com/user-attachments/assets/cdc65e98-6c85-4fd6-bdf2-9583b0347524)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=qDAPUfogVcY&ab_channel=GillesNuytens)
+
+
+### 2014 – Winter's Tale
+
+![download](https://github.com/user-attachments/assets/5ed0aa76-34ec-4a71-8948-b93ec64cadd5)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=WbK1hdgWPZU&list=PL50XmB0cU4fSO9TmGIcJfFMtqPI9Ov0Zs&ab_channel=LukaMilfiy)
+
+
+### 2013 – Rush - No Limite da Emoção
+
+![download](https://github.com/user-attachments/assets/c7964641-c981-4b66-9755-6698477f3f0c)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=WmjyiJp5q_s&list=PLO2UXb7xuD762DICkOoPUkpp53EBZ6m4F&ab_channel=rushsoundtrack)
+
+
+### 2013 – 12 Years a Slave
+
+![download](https://github.com/user-attachments/assets/f259695a-6673-48ea-888a-2da0fd3fbc59)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=nMbRBc7gHuw&list=PLBiDqelcEmEqp0YVG3_eoYjXWaCzLeGFh&ab_channel=SoundtrackSpace)
+
+
+### 2013 – Mr. Morgan's Last Love
+
+![download](https://github.com/user-attachments/assets/5045ead2-d065-4de7-9049-727b3a8767c9)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=ARICezgqsl4&ab_channel=PNAeroneer)
+
+
+### 2013 – O Cavaleiro Solitário
+
+
+[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+
+
+### 2013 – Man of Steel
+
+
+[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+
+
+### 2012 – The Dark Knight Rises
+
+
+[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+
+
+### 2012 – Madagascar 3: Os Procurados
+
+
+[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+
+
+### 2011 – Sherlock Holmes: O Jogo de Sombras
+
+
+[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+
+
+### 2011 – Kung Fu Panda 2
+
+
+[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+
+
+### 2011 – Pirates of the Caribbean: On Stranger Tides
+
+
+[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+
+
+### 2011 – Rango
+
+
+[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+
+
+### 2011 – O Dilema
+
+
+[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+
+
+### 2010 – Como Você Sabe
+
+
+[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+
+
+### 2010 – Megamente
+
+
+[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+
+
+### 2010 – A Origem
+
+
+[Ouvir a Música](https://www.youtube.com/watch?v=ueR0g6OuDws&list=PLAV9e1ws3rQ_HDW0_tLfO-ChDAac7jWOs&ab_channel=SoundtrackParadise)
+
