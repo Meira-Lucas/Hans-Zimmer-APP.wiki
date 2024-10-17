@@ -97,3 +97,44 @@
 **Fundação e História:** Sony Pictures Entertainment, uma subsidiária da Sony Corporation, foi originalmente fundada como Columbia Pictures em 1920. Em 1989, a Sony adquiriu a Columbia Pictures, e desde então, a empresa expandiu-se significativamente, incorporando outros estúdios e propriedades.
 
 **Projetos com Zimmer:** Trabalhos variados, incluindo trilhas sonoras para filmes de ação e drama.
+
+## Produtoras de Musicas
+
+![download](https://github.com/user-attachments/assets/cf865750-49c2-40be-91cd-dbd8f53088e4)
+
+- [Remote Control Productions](https://rcp.family/)
+
+**Descrição:** O estúdio fundado por Hans Zimmer, que se tornou um importante centro de composição para trilhas sonoras. A empresa abriga vários compositores e músicos que colaboram em projetos de filmes e jogos.
+
+**Contribuições:** Criação de trilhas sonoras inovadoras e suporte a novos talentos na música de cinema.
+
+
+***
+
+![download](https://github.com/user-attachments/assets/10f4312e-56b9-4a39-ba8b-21d5aeeb52cc)
+
+- [Interscope Records](https://interscope.com/?srsltid=AfmBOoqIdEWB_5OjzueeS9fC7XqtIsiz58mn_ruLwssC60k4cvwt02F7)
+
+**Descrição:** Um selo musical que faz parte do Universal Music Group, conhecido por sua diversidade e por lançar artistas de renome em vários gêneros.
+
+**Projetos com Zimmer:** Trabalhos em trilhas sonoras e colaborações musicais com artistas.
+
+## Empresas de Video Games
+
+![download](https://github.com/user-attachments/assets/53b750a5-f262-4523-bf58-ac63fea23a5e)
+
+- [activision](https://www.activision.com/)
+
+**Descrição:** Uma das maiores empresas de jogos do mundo, conhecida por suas franquias de sucesso, como "Call of Duty" e "Tony Hawk's Pro Skater".
+
+**Projetos com Zimmer:** Composição para "Call of Duty: Modern Warfare 2", onde sua música ajudou a intensificar a experiência de jogo.
+
+***
+
+![download](https://github.com/user-attachments/assets/68d9b3fd-c8c0-479e-9187-dc377c0ae085)
+
+- [Ubisoft](https://www.ubisoft.com/pt-br/)
+
+**Descrição:** Uma das maiores desenvolvedoras de jogos do mundo, famosa por franquias como "Assassin’s Creed", "Far Cry" e "Just Dance".
+
+**Projetos com Zimmer:** Participação na trilha sonora do filme "Assassin’s Creed", que é baseado na popular série de jogos.
