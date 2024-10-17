@@ -139,9 +139,22 @@
 
 **Projetos com Zimmer:** Participação na trilha sonora do filme "Assassin’s Creed", que é baseado na popular série de jogos.
 
-# Trabalhos 
+# Trabalhos de Hans Zimmer
 
-Filmografia
-2024 – Kung Fu Panda 4 
+## Filmografia
+
+### 2024 – Kung Fu Panda 4 
+
+![download](https://github.com/user-attachments/assets/634a97e2-0c66-4989-9cce-535a4a40df2f)
+
 [Ouvir a Música](https://www.youtube.com/watch?v=ecft7LcGW1w&ab_channel=HansZimmer-Topic)
-2024 – [Dune: Part Two](https://pt.wikipedia.org/wiki/Dune:_Part_Two)
+
+### 2024 - Dune: Part Two
+
+![download](https://github.com/user-attachments/assets/e5bc82ef-9e8d-4796-ae27-16134e5e86f1)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=igtwOdqboT0&ab_channel=WaterTowerMusic)
+
+
+
+
