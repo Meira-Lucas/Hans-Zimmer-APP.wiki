@@ -11,7 +11,7 @@
 
 ![download](https://github.com/user-attachments/assets/f3199a63-47af-4d40-8b4f-03c434225b30)
 
-- [Warner Bros.](https://www.warnerbros.com.br/) <br>
+### [Warner Bros.](https://www.warnerbros.com.br/) <br>
 
 **Fundação e História:** Warner Bros. Entertainment Inc. foi fundada em 4 de abril de 1923 por Harry, Albert, Sam e Jack Warner. O estúdio começou como uma empresa de exibição de filmes e rapidamente se estabeleceu como um dos principais estúdios de cinema em Hollywood, sendo um dos "Cinco Grandes" da indústria.
 
