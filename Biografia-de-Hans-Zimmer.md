@@ -533,9 +533,11 @@
 [Ouvir a Música](https://www.youtube.com/watch?v=fE7TLtMaAok&list=PLCD1E3CB368D66E55&ab_channel=BmSt32)
 ### 2005 – Batman Begins
 
+![download](https://github.com/user-attachments/assets/ebd0088b-21a6-4be2-8698-b8dc6b023bb8)
 
-[Ouvir a Música](https://www.youtube.com/watch?v=MPKmCWjN4kc&ab_channel=diegosauron)
+[Ouvir a Música](https://www.youtube.com/watch?v=fE7TLtMaAok&list=PLCD1E3CB368D66E55&ab_channel=BmSt32)
 ### 2005 – Madagascar
 
+![download](https://github.com/user-attachments/assets/16e71171-36db-4ca7-a75f-3a0c3f551222)
 
-[Ouvir a Música](https://www.youtube.com/watch?v=MPKmCWjN4kc&ab_channel=diegosauron)
+[Ouvir a Música](https://www.youtube.com/watch?v=1yoV81m22VY&list=PL_2EVN_1al3fftU2dDhV-fC_vx5Sj3RBN&ab_channel=liamdude5)
