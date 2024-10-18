@@ -739,98 +739,287 @@
 
 [Ouvir a Música](https://www.youtube.com/watch?v=KEP0x9JrTq0)
 
-1995 – Muito Além de Rangum
+### 1995 – Muito Além de Rangum
 
-1995 – Maré Vermelha
+![download](https://github.com/user-attachments/assets/751f56ed-7c79-489c-85c8-2f500e96e922)
 
-1994 – Zona Mortal
+[Ouvir a Música](https://www.youtube.com/watch?v=2w7KLtBqaEQ&list=PLEtrphjfM7Jfgtxa_08Us1HoxD-hy_DVK)
 
-1994 – O Rei Leão
+### 1995 – Maré Vermelha
 
-1994 – Um Novo Homem
+![download](https://github.com/user-attachments/assets/b1a15376-e016-475c-a00c-cc711febfc7c)
 
-1994 – Disposto a Tudo
+[Ouvir a Música](https://www.youtube.com/watch?v=JNiK-rfzZPE&list=PLHRc4emDQcPH1kLl4_CmR5BBZEj-0sWpa)
 
-1993 – A Casa dos Espíritos
+### 1994 – Zona Mortal
 
-1993 – Jamaica Abaixo de Zero
+![download](https://github.com/user-attachments/assets/8a68c27f-ad6f-4b1c-9af2-8e04e4b0f5c5)
 
-1993 – Amor à Queima Roupa
+[Ouvir a Música](https://www.youtube.com/watch?v=ikvLi1-uMoM&list=PLbvs_hsdHbxVqhAJzKjZ0Pe99vRXarG4R)
 
-1993 – Calendar Girl
+### 1994 – O Rei Leão
 
-1993 – Younger and Younger
+![download](https://github.com/user-attachments/assets/0aec5143-95fa-490a-af52-044e37eb3366)
 
-1993 – A Assassina
+[Ouvir a Música](https://www.youtube.com/watch?v=XCrMPCjrHhM&list=PL961EFB4DC8BC9DC6)
 
-1992 – A Revolta dos Brinquedos
+### 1994 – Um Novo Homem
 
-1992 – Spies Inc.
+![download](https://github.com/user-attachments/assets/19032b81-ad18-43f8-8ff9-9259b87660bf)
 
-1992 – Uma Equipe Muito Especial
+[Ouvir a Música](https://www.youtube.com/watch?v=uzY5DY8J4kU&list=PLIFf2Hrlv8gSWvwyCD8NhmlOeT-xZQL09)
 
-1992 – O Poder de um Jovem
+### 1994 – Disposto a Tudo
 
-1992 – Radio Flyer
+![download](https://github.com/user-attachments/assets/cbe63f0a-5625-4a17-ae63-94d10e827cba)
 
-1991 – K2 - A Montanha da Morte (versão europeia)
+[Ouvir a Música](https://www.youtube.com/watch?v=h2EeB-QPY7o)
 
-1991 – Where Sleeping Dogs Lie
+### 1993 – A Casa dos Espíritos
 
-1991 – Uma Segunda Chance
+![download](https://github.com/user-attachments/assets/c45323a3-d142-4444-afc5-3dfb10ccc289)
 
-1991 – Backdraft - Cortina de Fogo
+[Ouvir a Música](https://www.youtube.com/watch?v=v8BfG93oe_Y)
 
-1991 – Thelma & Louise
+### 1993 – Jamaica Abaixo de Zero
 
-1990 – Green Card - Passaporte para o Amor
+![download](https://github.com/user-attachments/assets/d5868606-e731-4e61-bdaf-a95f18c6f331)
 
-1990 – Morando com o Perigo
+[Ouvir a Música](https://www.youtube.com/watch?v=n0gWvjF7EUk&list=PLohYzz4btpaR3g4KsqJTHhbUy2vbPJF-f)
 
-1990 – Dias de Trovão
+### 1993 – Amor à Queima Roupa
 
-1990 – Vidas Que o Destino Marcou
+![download](https://github.com/user-attachments/assets/805c39e6-1c42-40a6-95c7-f98230a86362)
 
-1990 – Alta Tensão
+[Ouvir a Música](https://www.youtube.com/watch?v=yLawuPj4I9o)
 
-1990 – Noites de Crime e Paixão
+### 1993 – Calendar Girl
 
-1989 – Conduzindo Miss Daisy
+![download](https://github.com/user-attachments/assets/d1c83c14-dd1e-442c-9eb8-55c7f61098d6)
 
-1989 – Chuva Negra
+[Ouvir a Música](https://www.youtube.com/watch?v=pSW0VZLUDxM)
 
-1989 – Diamond Skulls
+### 1993 – Younger and Younger
 
-1989 – Twister
+![download](https://github.com/user-attachments/assets/c07296db-7a16-4266-9292-0a84323fe73c)
 
-1988 – Rain Man
+[Ouvir a Música](https://www.youtube.com/watch?v=wNCD4MuM9Eg)
 
-1988 – A Casa dos Sonhos
+### 1993 – A Assassina
 
-1988 – O Segredo de um Homem
+![download](https://github.com/user-attachments/assets/ec74a483-7f66-4208-9d04-6a3125c356a1)
 
-1988 – Nightmare at Noon
+[Ouvir a Música](https://www.youtube.com/watch?v=h_f3IFpbF2I&list=PLxOPkrIZGdAhUV1exyE753nRJ7H8WT8GM)
 
-1988 – The Fruit Machine
+### 1992 – A Revolta dos Brinquedos
 
-1988 – Um Mundo à Parte
+![download](https://github.com/user-attachments/assets/58ac6596-88b2-485a-8d79-417cd4fc08f2)
 
-1988 – Taffin - O Defensor Implacável
+[Ouvir a Música](https://www.youtube.com/watch?v=RPIsOc8rztE)
 
-1988 – The Nature of the Beast
+### 1992 – Spies Inc.
 
-1987 – Comeback (Filme para TV)
+![download](https://github.com/user-attachments/assets/2bfdaa52-2803-4e6e-b504-cffb86f99b3c)
 
-1987 – Terminal Exposure
+[Ouvir a Música](https://www.youtube.com/watch?v=PH6U6_xu6JM)
 
-1986 – The Zero Boys
+### 1992 – Uma Equipe Muito Especial
 
-1986 – Separate Vacations
+![download](https://github.com/user-attachments/assets/069ddf24-2d3e-4d3f-930d-8ff73b242382)
 
-1985 – Wild Horses (Filme para TV)
+[Ouvir a Música](https://www.youtube.com/watch?v=5__0aNjRwCg&list=PLohYzz4btpaTsjLWtnywjBpqILL1f1w4R)
 
-1985 – Malícia Atômica / Einstein & Marilyn: O Encontro do Século
+### 1992 – O Poder de um Jovem
 
-1984 – Histoire d'O: Chapitre 2
+![download](https://github.com/user-attachments/assets/e0f34c13-9333-4387-85e1-4d4d41f4d542)
 
-1984 – O Sucesso É a Melhor Vingança
+[Ouvir a Música](https://www.youtube.com/watch?v=dR5ox7PLBzM)
+
+### 1992 – Radio Flyer
+
+![download](https://github.com/user-attachments/assets/5aa21fc3-bd95-4502-8c91-b7c3bebb180e)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=nNUS7XVXQq0)
+
+### 1991 – K2 - A Montanha da Morte (versão europeia)
+
+![download](https://github.com/user-attachments/assets/c2ec9880-bd19-4310-a87a-7b2c62eee1b8)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=-wegaU15Y4I)
+
+### 1991 – Where Sleeping Dogs Lie
+
+![download](https://github.com/user-attachments/assets/60e0930e-90aa-421f-a878-41f38fa2e023)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=AH7svHoYrGs)
+
+### 1991 – Uma Segunda Chance
+
+![download](https://github.com/user-attachments/assets/8bcc7ce0-a07a-4334-a253-166c81aef14d)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=XWeZDety2hI&list=PLB44BA2BE304E13BA)
+
+### 1991 – Backdraft - Cortina de Fogo
+
+![download](https://github.com/user-attachments/assets/d864681a-5804-4254-9ce9-9d9f06d50ded)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=fJMlSYFDIeQ)
+
+### 1991 – Thelma & Louise
+
+![download](https://github.com/user-attachments/assets/f6e6e492-e2a2-4941-b66a-5a7f33bc68a8)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=oHew2D9zDw0)
+
+### 1990 – Green Card - Passaporte para o Amor
+
+![download](https://github.com/user-attachments/assets/bc0a4f2f-2c69-42a0-8ca4-129a1a3cabbf)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=mCoOpWV0qd8)
+
+### 1990 – Morando com o Perigo
+
+![download](https://github.com/user-attachments/assets/c204f81c-3747-4ac8-a648-47ea064e7202)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=f6kcNqh8Rb8)
+
+### 1990 – Dias de Trovão
+
+![download](https://github.com/user-attachments/assets/4d9f38a2-4357-4b51-b31d-f0a5a5d59dbc)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=sv2s0RCYs2c)
+
+### 1990 – Vidas Que o Destino Marcou
+
+![download](https://github.com/user-attachments/assets/5cf390c0-cb83-4cfb-ac14-54a835dee18d)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=-dJJPV-V_Zc)
+
+### 1990 – Alta Tensão
+
+![download](https://github.com/user-attachments/assets/c4d4afd0-d99f-4c55-8d0e-3955ddec1ae3)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=2T1jlDu686U)
+
+### 1990 – Noites de Crime e Paixão
+
+![download](https://github.com/user-attachments/assets/9006e648-b177-42eb-963a-7fe74622a59a)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=25qlgOTou3Q)
+
+### 1989 – Conduzindo Miss Daisy
+
+![download](https://github.com/user-attachments/assets/95298bef-8364-4570-9750-fed9d8494ef4)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=DrtRaRwk4X4)
+
+### 1989 – Chuva Negra
+
+![download](https://github.com/user-attachments/assets/fc5acc7e-4fd4-4c8d-9d16-1bb3c958dcc6)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=4mav_FDsrbc)
+
+### 1989 – Diamond Skulls
+
+![download](https://github.com/user-attachments/assets/d8ca6f23-44a3-40c3-989a-29fa68565a55)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=h4thR52_IXY)
+
+### 1989 – Twister
+
+![download](https://github.com/user-attachments/assets/6e74ee73-01d5-4864-99ad-416e62e9e6b9)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=hulpgpi80e4)
+
+### 1988 – Rain Man
+
+![download](https://github.com/user-attachments/assets/997345b7-f941-4edb-b140-1f703e75d1eb)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=49e7wCN5G2s&list=PLp4L_8E3k2eq9anp__aZkcvwycnTl21L_)
+
+### 1988 – A Casa dos Sonhos
+
+![download](https://github.com/user-attachments/assets/02b61a61-615b-47df-9522-50d65b2acdd3)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=BPudNpAQGSY)
+
+### 1988 – O Segredo de um Homem
+
+![download](https://github.com/user-attachments/assets/eac7f489-9c1c-49e3-a2cc-9a1a42a64276)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=QghDZp0nRoY)
+
+### 1988 – Nightmare at Noon
+
+![download](https://github.com/user-attachments/assets/838b451b-6a34-40f9-9256-a3ab75ba5a81)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=pp8ARqvVR0o)
+
+### 1988 – The Fruit Machine
+
+![download](https://github.com/user-attachments/assets/184646c2-9017-4bde-bc40-c94c33dd1059)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=6i29Y9N3_hg)
+
+### 1988 – Um Mundo à Parte
+
+![download](https://github.com/user-attachments/assets/8f8f704c-a31b-4a28-8277-f4854670c045)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=Us6zjTESqHU&list=PLxOPkrIZGdAj99zLm6oCRvBd6S0z3gdHC)
+
+### 1988 – Taffin - O Defensor Implacável
+
+![download](https://github.com/user-attachments/assets/b154f2e6-94e4-45cd-a331-89c58ef8ba7b)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=T1FnTDFKWaE&list=RDT1FnTDFKWaE&start_radio=1)
+
+### 1988 – The Nature of the Beast
+
+![download](https://github.com/user-attachments/assets/847de3ad-619b-4573-9845-7fb0d5aa1a30)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=UFcyXOP2xwI&list=RDUFcyXOP2xwI&start_radio=1)
+
+### 1987 – Comeback (Filme para TV)
+
+
+[Ouvir a Música](https://www.youtube.com/watch?v=JNiK-rfzZPE&list=PLHRc4emDQcPH1kLl4_CmR5BBZEj-0sWpa)
+
+### 1987 – Terminal Exposure
+
+![download](https://github.com/user-attachments/assets/3141e45a-d5b2-45d9-a475-f448e33cd1c1)
+
+
+### 1986 – The Zero Boys
+
+![download](https://github.com/user-attachments/assets/c499c8d5-8990-4044-ac22-cd36a44d9623)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=Z7Jyu-ed_S8)
+
+### 1986 – Separate Vacations
+
+![download](https://github.com/user-attachments/assets/f88f6075-6584-4340-b3f0-158c2d26fd9e)
+
+
+### 1985 – Wild Horses (Filme para TV)
+
+![download](https://github.com/user-attachments/assets/f3e68d1d-e15c-4367-81e1-e454a0e735cc)
+
+
+
+### 1985 – Malícia Atômica / Einstein & Marilyn: O Encontro do Século
+
+![download](https://github.com/user-attachments/assets/b67cc8ea-6215-458c-9c21-18dc14018cf6)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=PJh6Du-n_TI)
+
+### 1984 – Histoire d'O: Chapitre 2
+
+![download](https://github.com/user-attachments/assets/a69f8b0e-945a-4012-807c-454b4579edd9)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=-HDyQgb9wwI&list=PLfU4QxPMfa5BN-KwtZopGXlbDEeTwRmuK)
+
+### 1984 – O Sucesso É a Melhor Vingança
+
+![download](https://github.com/user-attachments/assets/9fbe2bbf-eb16-43d1-9a39-09af840f0012)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=ohBmli2q9Z0)
