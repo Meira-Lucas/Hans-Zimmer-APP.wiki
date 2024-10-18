@@ -654,7 +654,12 @@
 [Ouvir a Música](https://www.youtube.com/watch?v=hCvtcYB2ZTI&list=PL_hCriEzAh0qhlOOJO_qwqDcP-YyvXxv3&ab_channel=ElijahDixon)
 
 
-1999 – Suando Frio
+### 1999 – Suando Frio
+
+![download](https://github.com/user-attachments/assets/4fef73c6-1524-4df9-9e77-5e616a082bf5)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=ILv8mFdQZts&list=PLohYzz4btpaQ4ZV7UXA-vz27IWFrgFJFG)
+
 1998 – Além da Linha Vermelha
 1998 – O Príncipe do Egito
 1997 – Melhor É Impossível
