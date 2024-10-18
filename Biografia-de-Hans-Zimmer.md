@@ -447,3 +447,93 @@
 
 [Ouvir a Música](https://www.youtube.com/watch?v=MPKmCWjN4kc&ab_channel=diegosauron)
 
+### 2009 – Henrique IV - O Grande Rei da França
+
+![download](https://github.com/user-attachments/assets/7b4cacca-e05b-4053-8890-880878dedc92)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=u5uMFQly7WM&ab_channel=Bihox)
+### 2009 – Sherlock Holmes
+
+![download](https://github.com/user-attachments/assets/b14f4b0f-3e39-46a0-afb9-e72b890ec666)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=2N3urCXhEqs&list=PL56E1986CC4850618&ab_channel=MrLuisZimmer)
+### 2009 – Simplesmente Complicado
+
+![download](https://github.com/user-attachments/assets/ce6618ea-a485-4a5b-a57d-a335fae810a0)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=K7LGcrZrvdk&list=PL27384D530DDC21AD&ab_channel=MrLuisZimmer)
+### 2009 – Anjos e Demônios
+
+![download](https://github.com/user-attachments/assets/de0aa6bf-e0a5-4a6c-8067-43328aa9a5a0)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=ipal8_S0RlI&ab_channel=EpicMusicChannel%28EMC%29)
+### 2008 – Madagascar 2: A Grande Escapada
+
+![download](https://github.com/user-attachments/assets/0eb67652-c55d-49aa-839c-6f681ab32867)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=PMC8CYMROXM&list=PLaduGRRFc7PKzPotSNVe0ACfsqKu-IRfI&ab_channel=Brom2222)
+### 2008 – Frost/Nixon
+
+![download](https://github.com/user-attachments/assets/95ae8262-7478-4a9d-a34a-b6e5e066112c)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=fVw_lb_3iWg&list=PLnpIGDCblPQWV19jRyUqFo37NarSibqWn&ab_channel=SimplyGreatMusic)
+### 2008 – Vidas Que Se Cruzam
+
+![download](https://github.com/user-attachments/assets/e23e9ef3-3375-40e0-b74b-f28012db9fed)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=CLSah6c7xGU&ab_channel=quemfalaoquequer)
+### 2008 – The Dark Knight
+
+![download](https://github.com/user-attachments/assets/64a8b0dd-88a3-4de9-91ce-60348e18a7ac)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=94TAFSMdkvk&list=RD94TAFSMdkvk&start_radio=1&rv=94TAFSMdkvk&ab_channel=xman77c)
+### 2008 – Kung Fu Panda
+
+
+[Ouvir a Música](https://www.youtube.com/watch?v=MPKmCWjN4kc&ab_channel=diegosauron)
+### 2008 – Casi divas
+
+![download](https://github.com/user-attachments/assets/b78f6f4e-979d-48fa-96ea-1d0e54258eef)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=4ls4nauu3lM&ab_channel=FilmScoreFan)
+### 2007 – Os Simpsons: O Filme
+
+![download](https://github.com/user-attachments/assets/2149a636-2214-4544-95be-e28855095601)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=Fos-S4LDOd4&list=PL0CB923A09B27AC08&ab_channel=BestScores)
+### 2007 – Pirates of the Caribbean: At World's End
+
+![download](https://github.com/user-attachments/assets/800916e9-439c-42d7-9570-7a8347623539)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=dfgJYRdNwDE&ab_channel=HansZimmer-Topic)
+### 2006 – O Amor Não Tira Férias
+
+![download](https://github.com/user-attachments/assets/82b85518-19de-4531-84ac-4d0a8f41f6fb)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=9HkaVss_LKs&list=PL627CE3393270FAB9&ab_channel=wrangleroooo)
+### 2006 – Pirates of the Caribbean: Dead Man's Chest
+
+![download](https://github.com/user-attachments/assets/3b901ebf-825b-4030-86c4-e850a06edafc)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=_oR0somDrzI&list=PLC7712A6A96CB74B1&ab_channel=FilmScoreBuff)
+### 2006 – O Código Da Vinci
+
+![download](https://github.com/user-attachments/assets/eb40c98a-2c06-4e40-bfe2-a1913f8ef016)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=zaL7IQgSZcc&list=PLb6P1bt8hjU49CWhKYjBa5hI_D3KGZxa6&ab_channel=HansZimmer-Topic)
+### 2005 – O Sol de Cada Manhã
+
+
+[Ouvir a Música](https://www.youtube.com/watch?v=MPKmCWjN4kc&ab_channel=diegosauron)
+### 2005 – Der kleine Eisbär 2 - Die geheimnisvolle Insel
+
+
+[Ouvir a Música](https://www.youtube.com/watch?v=MPKmCWjN4kc&ab_channel=diegosauron)
+### 2005 – Batman Begins
+
+
+[Ouvir a Música](https://www.youtube.com/watch?v=MPKmCWjN4kc&ab_channel=diegosauron)
+### 2005 – Madagascar
+
+
+[Ouvir a Música](https://www.youtube.com/watch?v=MPKmCWjN4kc&ab_channel=diegosauron)
