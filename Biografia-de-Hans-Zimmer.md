@@ -541,3 +541,114 @@
 ![download](https://github.com/user-attachments/assets/16e71171-36db-4ca7-a75f-3a0c3f551222)
 
 [Ouvir a Música](https://www.youtube.com/watch?v=1yoV81m22VY&list=PL_2EVN_1al3fftU2dDhV-fC_vx5Sj3RBN&ab_channel=liamdude5)
+
+### 2004 – Espanglês
+
+![download](https://github.com/user-attachments/assets/c1604d11-4544-44c6-be5f-96c069395efd)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=v0YkCSjYqd4&list=PL498973CE5299AECF&ab_channel=MrLuisZimmer)
+### 2004 – A Estrela de Laura
+
+![download](https://github.com/user-attachments/assets/3e29e8cd-fb47-46bf-851d-769b41265c09)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=CQFzmhc4grk&list=PLTjDGxNzCk6lLdBCIwZrOZNcVckVaEeYF&ab_channel=LeapFrogFan07-SoundtrackOfficial)
+### 2004 – O Espanta Tubarões
+
+![download](https://github.com/user-attachments/assets/9470a327-f193-4179-bdb0-55bacb8db5fb)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=VpAFNoo6KBM&list=PLgAdl8Ueq4iY_7LlIsZlnRdbXx0f_t3J6&ab_channel=BraydenBunny)
+### 2004 – Os Thunderbirds
+
+![download](https://github.com/user-attachments/assets/21e38c02-d35a-4715-923d-fb15f341b08c)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=dZoKcqGDJZA&ab_channel=HansZimmer-Topic)
+### 2004 – Rei Arthur
+
+![download](https://github.com/user-attachments/assets/d4d689cd-c670-4cb8-ab60-fc1e9aa26d00)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=nQ4fkLBo_fA&list=PLDCD2BE8292006D38&ab_channel=EuphoriaOfficialDE)
+### 2003 – Pirates of the Caribbean: The Curse of the Black Pearl
+
+![download](https://github.com/user-attachments/assets/b7fcd4ae-7e71-4a2c-a3b3-01bc900b644f)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=rdB13lFexNk&ab_channel=SuiteMovieThemes)
+### 2003 – Alguém Tem Que Ceder
+
+![download](https://github.com/user-attachments/assets/d3e2e26f-4288-4ece-a27e-94dda4eec464)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=YzT_OjCp0ik&list=PLwRcswHO8umF-_kCb47k4XofONhQtnMIV&ab_channel=SoundtracksandMusicbyBermuda425)
+### 2003 – O Último Samurai
+
+![download](https://github.com/user-attachments/assets/d87c4c54-9927-4c74-a08b-71813117ab1c)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=CIaIJoG5EO4&list=PLLktKYXctU4jqbOwevp8ZKtGfqRwA41-n&ab_channel=TheEmptyEyes)
+### 2003 – Os Vigaristas
+
+![download](https://github.com/user-attachments/assets/7d67981b-9e23-415e-b655-564482675773)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=XZ8UU_IVOdM&ab_channel=markifish)
+### 2003 – Lágrimas do Sol
+
+![download](https://github.com/user-attachments/assets/f120b184-0e96-40c7-bd64-b0708c50c09b)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=mRmAVLETgKQ&list=PL1XVXKOW2-Xn3OebhOa5jxl9Ag599Zt_w&ab_channel=rdgtj3)
+### 2002 – O Chamado
+
+![download](https://github.com/user-attachments/assets/0e2e0405-dc0b-4ee4-a7e5-7668e42995b1)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=FlDw5UDsdWA&ab_channel=Trailermania)
+### 2002 – Spirit - O Corcel Indomável
+
+![download](https://github.com/user-attachments/assets/0e180172-b261-405c-9b2d-c0be383cb828)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=1elnKmGCaGc&list=PLnVtKNh5Zjkwib5Ws1uMaAuxJActtu8BS&ab_channel=HansZimmer-Topic)
+### 2001 – Falcão Negro em Perigo
+
+![download](https://github.com/user-attachments/assets/f1dc384d-15f6-447e-b4b6-ef7dd8fbab35)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=PVuLDXxI0Mw&list=PLsz_6sfJKpRJA-uuJzLbvhgLu5PaXmMuN&ab_channel=HansZimmer-Topic)
+### 2001 – Os Garotos da Minha Vida
+
+![download](https://github.com/user-attachments/assets/f8dcae0a-5f40-4c7f-aa10-7059da65ddee)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=hZM1qKzOod8&ab_channel=RottenTomatoesClassicTrailers)
+### 2001 – Invencível
+
+![download](https://github.com/user-attachments/assets/fd795687-bf47-485f-823d-0f69e98af801)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=Aux_hRJYED8&ab_channel=InvincibleMovie)
+### 2001 – Pearl Harbor
+
+![download](https://github.com/user-attachments/assets/36d16e55-a11c-4bf0-9564-eda716c7aced)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=opP4PcZ7aN4&ab_channel=stigno87)
+### 2001 – Hannibal
+
+![download](https://github.com/user-attachments/assets/d9aae31b-032a-4caf-a7ab-8f0019a855bf)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=iEoA505rbZA&list=PL194DFB631222A761&ab_channel=OnlyMovieSoundtracks)
+### 2001 – A Promessa (2001)
+
+![download](https://github.com/user-attachments/assets/880ad1fc-c8cc-43cb-9046-f634b6932909)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=iN8xdcPwsVM&ab_channel=FilmsFullOST)
+### 2000 – A Guerra das Perucas
+
+![download](https://github.com/user-attachments/assets/ca1f069b-aa5a-4be3-a5ac-ba08bf18c671)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=iN8xdcPwsVM&ab_channel=FilmsFullOST)
+### 2000 – Missão Impossível 2
+
+![download](https://github.com/user-attachments/assets/3ea13543-63ec-4d84-b9fe-da4f3e5a52d0)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=IFo5_uUZ0jo&list=PLqJZLbXWH6GV9CawS0-re-TNDlg3RTJiB&ab_channel=HansZimmer-Topic)
+### 2000 – Gladiador
+
+![download](https://github.com/user-attachments/assets/6a03b40c-2cc3-438f-ba8f-97fde0349071)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=-yOZEiHLuVU&ab_channel=mrgice3)
+### 2000 – O Caminho Para El Dorado
+
+![download](https://github.com/user-attachments/assets/e8fd04c1-3e88-4424-be6e-d61b87c095d4)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=hCvtcYB2ZTI&list=PL_hCriEzAh0qhlOOJO_qwqDcP-YyvXxv3&ab_channel=ElijahDixon)
