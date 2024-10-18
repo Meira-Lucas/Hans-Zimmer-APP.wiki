@@ -685,23 +685,59 @@
 
 [Ouvir a Música](https://www.youtube.com/watch?v=DYt-keJzqm0&list=PLxgTxXx3tlrRxXTqMqDtsQGLSG1AkyIe3)
 
-1997 – Smilla's Sense of Snow
+### 1997 – Smilla's Sense of Snow
 
-1996 – Um Anjo em Minha Vida
+![download](https://www.youtube.com/watch?v=1roIIorzUSc&list=PLM3G0aTEFKMHw7gLEepwLaZczTQB3sBy6)
 
-1996 – Estranha Obsessão
+[Ouvir a Música](https://www.youtube.com/watch?v=DYt-keJzqm0&list=PLxgTxXx3tlrRxXTqMqDtsQGLSG1AkyIe3)
 
-1996 – A Rocha
+### 1996 – Um Anjo em Minha Vida
 
-1996 – Os Muppets na Ilha do Tesouro
+![download](https://github.com/user-attachments/assets/50783c96-55c4-4d30-b19a-9366553456eb)
 
-1996 – A Última Ameaça
+[Ouvir a Música](https://www.youtube.com/watch?v=2p8BokP2gtA)
 
-1995 – Two Death
+### 1996 – Estranha Obsessão
 
-1995 – O Poder do Amor
+![download](https://github.com/user-attachments/assets/9465ca0d-95f2-4672-ad5e-fba0e1e8bfa7)
 
-1995 – Nove Meses
+[Ouvir a Música](https://www.youtube.com/watch?v=wZ3vIERDh7E&list=PLmeK839ohAL92A6VbN37OPzsGHS1_aDG4)
+
+### 1996 – A Rocha
+
+![download](https://github.com/user-attachments/assets/2494c2f3-0fb1-4bb2-8ff4-9910f856bbee)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=3gni22SLr6E&list=PLF_YkLE71wx7q2KQTqxsKx70qq2YAq4EP)
+
+### 1996 – Os Muppets na Ilha do Tesouro
+
+![download](https://github.com/user-attachments/assets/8b501c0a-8deb-494b-a3f5-b521a0bd83cb)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=TQJvwT6fGBM)
+
+### 1996 – A Última Ameaça
+
+![download](https://github.com/user-attachments/assets/58672677-a351-452f-a0a6-d4a942e06581)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=jbUBt_7lPK0)
+
+### 1995 – Two Death
+
+![download](https://github.com/user-attachments/assets/30e8ea79-821c-4fcc-a5c7-80270b2754bd)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=jbUBt_7lPK0)
+
+### 1995 – O Poder do Amor
+
+![download](https://github.com/user-attachments/assets/7a4d82dc-6bf0-4939-b00a-c95e60a03887)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=jfzzf0nDlVk&list=PLJ015KbrPFcM5fzE_Qh8Sgp_Jd7yd0fAF)
+
+### 1995 – Nove Meses
+
+![download](https://github.com/user-attachments/assets/98764eea-5f48-49ea-962c-7dbae36442ce)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=KEP0x9JrTq0)
 
 1995 – Muito Além de Rangum
 
