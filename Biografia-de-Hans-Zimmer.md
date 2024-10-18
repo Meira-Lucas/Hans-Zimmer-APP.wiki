@@ -523,12 +523,14 @@
 [Ouvir a Música](https://www.youtube.com/watch?v=zaL7IQgSZcc&list=PLb6P1bt8hjU49CWhKYjBa5hI_D3KGZxa6&ab_channel=HansZimmer-Topic)
 ### 2005 – O Sol de Cada Manhã
 
+![download](https://github.com/user-attachments/assets/06f8ec0f-d439-4364-85d6-e169e46aa5a2)
 
-[Ouvir a Música](https://www.youtube.com/watch?v=MPKmCWjN4kc&ab_channel=diegosauron)
+[Ouvir a Música](https://www.youtube.com/watch?v=BOSmAGBsOxc&list=PLN96aN59_v5fOYrEqfx9vIabQkZystSbb&ab_channel=ilovecaileespaeny)
 ### 2005 – Der kleine Eisbär 2 - Die geheimnisvolle Insel
 
+![download](https://github.com/user-attachments/assets/448da4f6-479d-4784-8f31-2894d9201ae1)
 
-[Ouvir a Música](https://www.youtube.com/watch?v=MPKmCWjN4kc&ab_channel=diegosauron)
+[Ouvir a Música](https://www.youtube.com/watch?v=osmd6kfeQjg&list=PLC4mu_-19eudcpamn3zkpePxkbgKpB4ca&ab_channel=NostalgiaGermany)
 ### 2005 – Batman Begins
 
 
