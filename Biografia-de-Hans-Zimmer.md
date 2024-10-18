@@ -489,6 +489,7 @@
 [Ouvir a Música](https://www.youtube.com/watch?v=94TAFSMdkvk&list=RD94TAFSMdkvk&start_radio=1&rv=94TAFSMdkvk&ab_channel=xman77c)
 ### 2008 – Kung Fu Panda
 
+![download](https://github.com/user-attachments/assets/f24deacd-6876-46a1-ad9e-68ad32ae0791)
 
 [Ouvir a Música](https://www.youtube.com/watch?v=MPKmCWjN4kc&ab_channel=diegosauron)
 ### 2008 – Casi divas
