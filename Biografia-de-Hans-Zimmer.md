@@ -661,64 +661,140 @@
 
 [Ouvir a Música](https://www.youtube.com/watch?v=ILv8mFdQZts&list=PLohYzz4btpaQ4ZV7UXA-vz27IWFrgFJFG)
 
-1998 – Além da Linha Vermelha
-1998 – O Príncipe do Egito
-1997 – Melhor É Impossível
-1997 – O Pacificador
+### 1998 – Além da Linha Vermelha
+
+![download](https://github.com/user-attachments/assets/69d9096a-b854-4265-80c0-d2cf7ca533a9)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=Z1rIrN9eZKk&list=PLdhndDr-qwRXzUFMVTlRd5ZinHMe508NV)
+
+### 1998 – O Príncipe do Egito
+
+![download](https://github.com/user-attachments/assets/1edebc00-6812-42fc-923f-05e4f514ce7b)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=lCbJgOGMa_s&list=PLp7o1q38PjxEy87rYn1pkOAWt_YZhEKcc&index=1)
+
+### 1997 – Melhor É Impossível
+
+![download](https://github.com/user-attachments/assets/7d47f9e3-72a3-463f-b8be-dbb08f0bb2c8)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=CBmUfNFlkYw&list=PLIoFxSeC9xA5poAFYrQwYxrNhp1ss3_Q0)
+
+### 1997 – O Pacificador
+
+![download](https://github.com/user-attachments/assets/00a23fd0-6f1d-427a-9605-cb8c677c714a)
+
+[Ouvir a Música](https://www.youtube.com/watch?v=DYt-keJzqm0&list=PLxgTxXx3tlrRxXTqMqDtsQGLSG1AkyIe3)
+
 1997 – Smilla's Sense of Snow
+
 1996 – Um Anjo em Minha Vida
+
 1996 – Estranha Obsessão
+
 1996 – A Rocha
+
 1996 – Os Muppets na Ilha do Tesouro
+
 1996 – A Última Ameaça
+
 1995 – Two Death
+
 1995 – O Poder do Amor
+
 1995 – Nove Meses
+
 1995 – Muito Além de Rangum
+
 1995 – Maré Vermelha
+
 1994 – Zona Mortal
+
 1994 – O Rei Leão
+
 1994 – Um Novo Homem
+
 1994 – Disposto a Tudo
+
 1993 – A Casa dos Espíritos
+
 1993 – Jamaica Abaixo de Zero
+
 1993 – Amor à Queima Roupa
+
 1993 – Calendar Girl
+
 1993 – Younger and Younger
+
 1993 – A Assassina
+
 1992 – A Revolta dos Brinquedos
+
 1992 – Spies Inc.
+
 1992 – Uma Equipe Muito Especial
+
 1992 – O Poder de um Jovem
+
 1992 – Radio Flyer
+
 1991 – K2 - A Montanha da Morte (versão europeia)
+
 1991 – Where Sleeping Dogs Lie
+
 1991 – Uma Segunda Chance
+
 1991 – Backdraft - Cortina de Fogo
+
 1991 – Thelma & Louise
+
 1990 – Green Card - Passaporte para o Amor
+
 1990 – Morando com o Perigo
+
 1990 – Dias de Trovão
+
 1990 – Vidas Que o Destino Marcou
+
 1990 – Alta Tensão
+
 1990 – Noites de Crime e Paixão
+
 1989 – Conduzindo Miss Daisy
+
 1989 – Chuva Negra
+
 1989 – Diamond Skulls
+
 1989 – Twister
+
 1988 – Rain Man
+
 1988 – A Casa dos Sonhos
+
 1988 – O Segredo de um Homem
+
 1988 – Nightmare at Noon
+
 1988 – The Fruit Machine
+
 1988 – Um Mundo à Parte
+
 1988 – Taffin - O Defensor Implacável
+
 1988 – The Nature of the Beast
+
 1987 – Comeback (Filme para TV)
+
 1987 – Terminal Exposure
+
 1986 – The Zero Boys
+
 1986 – Separate Vacations
+
 1985 – Wild Horses (Filme para TV)
+
 1985 – Malícia Atômica / Einstein & Marilyn: O Encontro do Século
+
 1984 – Histoire d'O: Chapitre 2
+
 1984 – O Sucesso É a Melhor Vingança
