@@ -981,12 +981,14 @@
 
 ### 1987 – Comeback (Filme para TV)
 
+![download](https://github.com/user-attachments/assets/3141e45a-d5b2-45d9-a475-f448e33cd1c1)
 
 [Ouvir a Música](https://www.youtube.com/watch?v=JNiK-rfzZPE&list=PLHRc4emDQcPH1kLl4_CmR5BBZEj-0sWpa)
 
 ### 1987 – Terminal Exposure
 
-![download](https://github.com/user-attachments/assets/3141e45a-d5b2-45d9-a475-f448e33cd1c1)
+![download](https://github.com/user-attachments/assets/2f5347b5-06c2-4f86-8ba1-753a41989384)
+
 
 
 ### 1986 – The Zero Boys
