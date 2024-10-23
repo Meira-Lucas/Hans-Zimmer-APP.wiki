@@ -16,11 +16,7 @@
 - Classe/Atributo: style, textAlign.
 
 
-
-
-
-
-
+***
 
 ## Tela biografia
 
@@ -47,6 +43,8 @@ Contara um pouco sobre Hans e sua ascensão
 **Text:**
 - Para exibir as informações biográficas
 
+***
+
 ## Tela trilhas premiadas
 
 ![Captura de tela 2024-10-22 214241](https://github.com/user-attachments/assets/76ae9f04-f962-433f-9568-b0a35c5d504b)
@@ -67,7 +65,9 @@ A tela irá mostrar alguns dos projetos premiados feitos pelo Hans Zimmer em sua
 **Flutter_sound**
 - Um widget de som no Flutter é uma ferramenta que permite reproduzir áudio em um aplicativo
 
-## Tela empresas - (Contara com possiveis alterações no futuro)
+***
+
+## Tela empresas - (Contara com possíveis alterações no futuro)
 
 ![Captura de tela 2024-10-22 214322](https://github.com/user-attachments/assets/90eba6f2-29d4-4c44-9e63-6c9340c0fc68)
 
