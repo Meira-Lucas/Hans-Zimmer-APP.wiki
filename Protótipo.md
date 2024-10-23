@@ -67,7 +67,7 @@ A tela irá mostrar alguns dos projetos premiados feitos pelo Hans Zimmer em sua
 **Flutter_sound**
 - Um widget de som no Flutter é uma ferramenta que permite reproduzir áudio em um aplicativo
 
-## Tela empresas 
+## Tela empresas - (Contara com possiveis alterações no futuro)
 
 ![Captura de tela 2024-10-22 214322](https://github.com/user-attachments/assets/90eba6f2-29d4-4c44-9e63-6c9340c0fc68)
 
