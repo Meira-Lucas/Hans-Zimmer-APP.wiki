@@ -56,3 +56,13 @@ Contara um pouco sobre Hans e sua ascensão
 ### Objetivo
 A tela irá mostrar alguns dos projetos premiados feitos pelo Hans Zimmer em sua carreira como compositor e músico.
 
+### Widgets Utilizados:
+
+**AppBar:**
+- Exibe os ícones para troca de tela.
+
+**Image:**
+- Para exibir as fotos da capa do filme a qual a trilha/música pertence.
+
+**Flutter_sound**
+- Um widget de som no Flutter é uma ferramenta que permite reproduzir áudio em um aplicativo
