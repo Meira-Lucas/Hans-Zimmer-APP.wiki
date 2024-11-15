@@ -90,3 +90,14 @@ Contar um pouco sobre o tempo de Zimmer nessas empresas e seus projetos.
 
 **video_player**
 - Mostrar onde trabalho foi aplicado nos filmes.
+
+
+# Video do app
+
+
+https://github.com/user-attachments/assets/d140b5a0-2860-49d5-888d-403001139886
+
+
+
+
+
