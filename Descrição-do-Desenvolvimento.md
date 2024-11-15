@@ -689,3 +689,10 @@ flutter_native_splash:
 - **audioplayers: Permite reproduzir áudio (como músicas) dentro do seu aplicativo a partir de URLs ou arquivos locais.**
 
 - **url_launcher: Permite abrir URLs, como sites ou links de aplicativos externos, diretamente do seu app.**
+
+
+# Video app
+
+
+https://github.com/user-attachments/assets/c8df9b1d-34df-4ab7-ad0f-64643bcaeba0
+
